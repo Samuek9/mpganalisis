@@ -47,6 +47,10 @@ except (OSError, ValueError, ImportError):
 st.title('Estima el consumo de combustible')
 st.write('Ingresa las características del vehículo para conocer su consumo aproximado en ciudad.')
 st.caption('Puedes ingresar las características del vehículo sin indicar su año. El modelo se entrenó con datos históricos; su rendimiento en vehículos actuales no ha sido validado.')
+# Una predicción de otro modelo o de una versión anterior no se reutiliza.
+if 'vehicle_estimate_no_year_v1' in st.session_state and st.session_state['vehicle_estimate_no_year_v1'].get('model_signature') != meta['model_sha256']:
+    del st.session_state['vehicle_estimate_no_year_v1']
+
 prediction_tab, results_tab = st.tabs(['Estimar consumo', 'Resultados del modelo'])
 
 with prediction_tab:
@@ -78,11 +82,11 @@ with prediction_tab:
                 'Cilindrada': f'{displacement:g} litros', 'Peso': f'{weight:g} kg',
                 'Potencia': 'No ingresada' if unknown_hp else f'{horsepower:g} hp',
                 'Aceleración de 0 a 60 mph': f'{acceleration:g} segundos'}
-            st.session_state['last_prediction'] = {'output': output, 'notices': notices, 'details': details}
+            st.session_state['vehicle_estimate_no_year_v1'] = {'output': output, 'notices': notices, 'details': details, 'model_signature': meta['model_sha256']}
         except ValueError:
             st.error('No se pudo calcular el consumo. Revisa las características ingresadas.')
-    if 'last_prediction' in st.session_state:
-        result = st.session_state['last_prediction']
+    if 'vehicle_estimate_no_year_v1' in st.session_state:
+        result = st.session_state['vehicle_estimate_no_year_v1']
         row = result['output'].iloc[0]
         st.divider()
         st.subheader('Resultado de la última estimación')
@@ -165,5 +169,6 @@ with results_tab:
         st.write(f'**R²: {meta["metrics_test"]["r2"]:.3f}.** Compara el modelo con predecir siempre el promedio. No es un porcentaje de predicciones correctas.')
     st.caption('Estos resultados corresponden a vehículos históricos y consumo urbano. No permiten asegurar el mismo rendimiento en vehículos actuales.')
     st.link_button('Ver el análisis completo en el notebook', 'https://github.com/Samuek9/mpganalisis/blob/main/MPG_final.ipynb')
+
 
 
