@@ -6,6 +6,8 @@
     "holdout_disjunto": true,
     "grupos_identicos_disjuntos_en_todas_las_particiones": true,
     "model_year_excluido": true,
+    "displacement_excluido": true,
+    "seleccion_redundancia_dentro_de_cada_fold": true,
     "outer_folds_sin_test": true,
     "inner_folds_sin_outer_validation": true,
     "imputacion_y_escalado_por_fold": true,
@@ -16,31 +18,14 @@
     "cobertura_validacion_externa_por_fila": 2,
     "advertencia": "Los controles verifican las rutas programadas; no certifican independencia estadística perfecta ni datos externos nuevos."
   },
-  "publicacion": "Actualizada y comprobada en Streamlit Community Cloud.",
-  "modelo_sin_anio": true,
-  "predictores": [
-    "cylinders",
-    "displacement",
-    "horsepower",
+  "publicacion": "Actualización en preparación.",
+  "modelo_sin_anio_y_cilindrada": true,
+  "variables_finales": [
     "weight",
     "acceleration",
     "origin"
   ],
-  "particiones_por_grupos": "Verificadas en holdout, folds externos e internos.",
-  "conversiones_unidades": "litros a pulgadas cúbicas y kg a libras: verificadas.",
-  "interfaz": "Dos vistas; sin selector de año ni carga CSV.",
-  "auditoria_independiente": "Métricas, estadísticas, selección, pipeline, índices y grupos: OK.",
-  "url_publica": "https://mpg-consumo-samuek9.streamlit.app/",
-  "pruebas_publicas": [
-    "Dos vistas: Estimar consumo y Resultados del modelo",
-    "Formulario sin año",
-    "Predicción por defecto: 9.4 L/100 km y 25.0 MPG",
-    "Resultados sin métricas de la versión anterior"
-  ],
-  "regresion_sesion": "Estados de predicciones de versiones o modelos anteriores se invalidan; probado.",
-  "metricas_sin_anio": {
-    "rmse": 4.2818426635063656,
-    "mae": 2.9453713625341824,
-    "r2": 0.6772362101132607
-  }
+  "seleccion_redundancia_por_fold": "Auditada contra los índices y datos de entrenamiento de cada ajuste externo.",
+  "auditoria_independiente": "Métricas, hipótesis, grupos internos/externos, selección, persistencia y formulario: OK.",
+  "url_publica": "https://mpg-consumo-samuek9.streamlit.app/"
 }

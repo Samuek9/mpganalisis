@@ -2,6 +2,8 @@
   "holdout_disjunto": true,
   "grupos_identicos_disjuntos_en_todas_las_particiones": true,
   "model_year_excluido": true,
+  "displacement_excluido": true,
+  "seleccion_redundancia_dentro_de_cada_fold": true,
   "outer_folds_sin_test": true,
   "inner_folds_sin_outer_validation": true,
   "imputacion_y_escalado_por_fold": true,

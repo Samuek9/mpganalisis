@@ -1,7 +1,4 @@
 variable_1,variable_2,spearman
-cylinders,displacement,0.9134519562791654
-cylinders,horsepower,0.8063446706212778
-cylinders,weight,0.872486906909514
-displacement,horsepower,0.867291536418057
-displacement,weight,0.9408866889606864
-horsepower,weight,0.8659072511350349
+cylinders,horsepower,0.8271339517719216
+cylinders,weight,0.8757153088210639
+horsepower,weight,0.8735828591967454

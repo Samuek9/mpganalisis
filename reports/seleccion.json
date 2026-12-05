@@ -1,5 +1,5 @@
 {
-  "modelo_menor_rmse": "SVR",
+  "modelo_menor_rmse": "Red neuronal MLP",
   "modelo_seleccionado": "SVR",
   "margen_practico_mpg": 0.15,
   "alpha": 0.05,

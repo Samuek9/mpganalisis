@@ -1,0 +1,30 @@
+{
+  "candidatas": [
+    "cylinders",
+    "horsepower",
+    "weight",
+    "acceleration",
+    "origin"
+  ],
+  "seleccionadas": [
+    "weight",
+    "acceleration",
+    "origin"
+  ],
+  "excluidas_por_instruccion": [
+    "model_year",
+    "displacement"
+  ],
+  "redundantes_eliminadas": [
+    {
+      "variable": "horsepower",
+      "conservada": "weight",
+      "correlacion": 0.8735828591967454
+    },
+    {
+      "variable": "cylinders",
+      "conservada": "weight",
+      "correlacion": 0.8757153088210639
+    }
+  ]
+}

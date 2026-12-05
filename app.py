@@ -6,7 +6,6 @@ import streamlit as st
 from threadpoolctl import threadpool_limits
 from inference import ROOT, load_bundle, predict_frame
 
-LITRES_TO_CUBIC_INCHES = 61.0237440947
 KG_TO_LB = 2.20462262185
 ORIGIN_LABELS = {'usa': 'Estados Unidos', 'europe': 'Europa', 'japan': 'Japón'}
 MODEL_LABELS = {
@@ -48,45 +47,49 @@ st.title('Estima el consumo de combustible')
 st.write('Ingresa las características del vehículo para conocer su consumo aproximado en ciudad.')
 st.caption('Puedes ingresar las características del vehículo sin indicar su año. El modelo se entrenó con datos históricos; su rendimiento en vehículos actuales no ha sido validado.')
 # Una predicción de otro modelo o de una versión anterior no se reutiliza.
-if 'vehicle_estimate_no_year_v1' in st.session_state and st.session_state['vehicle_estimate_no_year_v1'].get('model_signature') != meta['model_sha256']:
-    del st.session_state['vehicle_estimate_no_year_v1']
+if 'vehicle_estimate_reduced_v1' in st.session_state and st.session_state['vehicle_estimate_reduced_v1'].get('model_signature') != meta['model_sha256']:
+    del st.session_state['vehicle_estimate_reduced_v1']
 
 prediction_tab, results_tab = st.tabs(['Estimar consumo', 'Resultados del modelo'])
 
 with prediction_tab:
     st.subheader('Características del vehículo')
+    cylinders, horsepower, unknown_hp, weight, acceleration, origin = 4, 90., False, 1270., 16., 'usa'
     with st.form('vehicle_form'):
         first, second = st.columns(2)
         with first:
-            cylinders = st.selectbox('Número de cilindros', [3, 4, 5, 6, 8], index=1)
+            if 'cylinders' in meta['features']:
+                cylinders = st.selectbox('Número de cilindros', [3, 4, 5, 6, 8], index=1)
             origin = st.selectbox('Origen', list(ORIGIN_LABELS), format_func=ORIGIN_LABELS.get)
-            displacement = st.number_input('Cilindrada del motor (litros)', min_value=.1, max_value=16., value=2.3, step=.1)
         with second:
-            weight = st.number_input('Peso del vehículo (kg)', min_value=100., max_value=7000., value=1270., step=10.)
-            horsepower = st.number_input('Potencia del motor (hp)', min_value=1., max_value=1000., value=90., step=1.)
-            unknown_hp = st.checkbox('No conozco la potencia', key='unknown_hp')
+            if 'weight' in meta['features']:
+                weight = st.number_input('Peso del vehículo (kg)', min_value=100., max_value=7000., value=1270., step=10.)
+            if 'horsepower' in meta['features']:
+                horsepower = st.number_input('Potencia del motor (hp)', min_value=1., max_value=1000., value=90., step=1.)
+                unknown_hp = st.checkbox('No conozco la potencia', key='unknown_hp')
             acceleration = st.number_input('Tiempo de 0 a 60 mph (segundos)', min_value=1., max_value=60., value=16., step=.1,
                 help='60 mph equivalen a unos 96,6 km/h. Usa el tiempo hasta esa velocidad.')
         submitted = st.form_submit_button('Calcular consumo', type='primary', width='stretch')
     if submitted:
-        # El modelo recibió pulgadas cúbicas y libras; la interfaz solicita litros y kg.
+        # El modelo recibió libras; la interfaz solicita kg.
         frame = pd.DataFrame([{'cylinders': cylinders,
-            'displacement': displacement*LITRES_TO_CUBIC_INCHES,
             'horsepower': np.nan if unknown_hp else horsepower,
             'weight': weight*KG_TO_LB, 'acceleration': acceleration,
-            'origin': origin}])
+            'origin': origin}])[meta['features']]
         try:
             with threadpool_limits(limits=1):
                 output, notices = predict_frame(model, frame, meta)
             details = {'Cilindros': str(cylinders), 'Origen': ORIGIN_LABELS[origin],
-                'Cilindrada': f'{displacement:g} litros', 'Peso': f'{weight:g} kg',
+                'Peso': f'{weight:g} kg',
                 'Potencia': 'No ingresada' if unknown_hp else f'{horsepower:g} hp',
                 'Aceleración de 0 a 60 mph': f'{acceleration:g} segundos'}
-            st.session_state['vehicle_estimate_no_year_v1'] = {'output': output, 'notices': notices, 'details': details, 'model_signature': meta['model_sha256']}
+            labels = {'cylinders':'Cilindros','horsepower':'Potencia','weight':'Peso','acceleration':'Aceleración de 0 a 60 mph','origin':'Origen'}
+            details = {labels[col]: details[labels[col]] for col in meta['features']}
+            st.session_state['vehicle_estimate_reduced_v1'] = {'output': output, 'notices': notices, 'details': details, 'model_signature': meta['model_sha256']}
         except ValueError:
             st.error('No se pudo calcular el consumo. Revisa las características ingresadas.')
-    if 'vehicle_estimate_no_year_v1' in st.session_state:
-        result = st.session_state['vehicle_estimate_no_year_v1']
+    if 'vehicle_estimate_reduced_v1' in st.session_state:
+        result = st.session_state['vehicle_estimate_reduced_v1']
         row = result['output'].iloc[0]
         st.divider()
         st.subheader('Resultado de la última estimación')
@@ -103,7 +106,7 @@ with prediction_tab:
             if 'vacíos' in notice:
                 st.info('Como no ingresaste la potencia, se utilizó un valor de referencia calculado con los vehículos de entrenamiento.')
             elif 'fuera del rango' in notice:
-                names = {'cylinders': 'número de cilindros', 'displacement': 'cilindrada', 'horsepower': 'potencia',
+                names = {'cylinders': 'número de cilindros', 'horsepower': 'potencia',
                          'weight': 'peso', 'acceleration': 'aceleración'}
                 label = names.get(notice.split(':')[0], 'dato ingresado')
                 st.warning(f'El valor de {label} está fuera del rango de los vehículos usados para entrenar el modelo. La estimación puede ser menos fiable.')
@@ -169,6 +172,7 @@ with results_tab:
         st.write(f'**R²: {meta["metrics_test"]["r2"]:.3f}.** Compara el modelo con predecir siempre el promedio. No es un porcentaje de predicciones correctas.')
     st.caption('Estos resultados corresponden a vehículos históricos y consumo urbano. No permiten asegurar el mismo rendimiento en vehículos actuales.')
     st.link_button('Ver el análisis completo en el notebook', 'https://github.com/Samuek9/mpganalisis/blob/main/MPG_final.ipynb')
+
 
 
 

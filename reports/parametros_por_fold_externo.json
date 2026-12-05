@@ -3,12 +3,46 @@
     "fold": 1,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 1,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -17,6 +51,23 @@
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -25,6 +76,23 @@
     "parametros": {
       "model__alpha": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -34,24 +102,75 @@
       "model__alpha": 0.1,
       "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 1,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 15,
+      "model__n_neighbors": 9,
       "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 1,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": 3,
+      "model__max_depth": 5,
       "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -59,8 +178,25 @@
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
-      "model__min_samples_leaf": 1
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -70,6 +206,23 @@
       "model__max_features": 0.8,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -80,50 +233,151 @@
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 1,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 15
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 7
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 1,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
+      "model__C": 10.0,
       "model__epsilon": 0.5,
-      "model__gamma": "scale"
+      "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 1,
     "modelo": "Red neuronal MLP",
     "parametros": {
-      "model__regressor__activation": "relu",
+      "model__regressor__activation": "tanh",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
-        32,
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.86162637134118
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8760036077611291
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -132,14 +386,48 @@
     "parametros": {
       "model__alpha": 1.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.01
+      "model__alpha": 0.001
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -149,42 +437,127 @@
       "model__alpha": 0.01,
       "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 15,
+      "model__n_neighbors": 9,
       "model__weights": "distance"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 2
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "Random Forest",
     "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 1
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "Extra Trees",
     "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -195,6 +568,23 @@
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -204,74 +594,227 @@
       "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 7
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 2,
     "modelo": "Red neuronal MLP",
     "parametros": {
-      "model__regressor__activation": "relu",
+      "model__regressor__activation": "tanh",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8623678851417506
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8712373028362559
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "Ridge",
     "parametros": {
-      "model__alpha": 10.0
+      "model__alpha": 1.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.1
+      "model__alpha": 0.001
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "Elastic Net",
     "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -281,15 +824,49 @@
       "model__max_depth": 3,
       "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "Random Forest",
     "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -299,6 +876,23 @@
       "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -306,9 +900,26 @@
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
-      "model__max_depth": 3,
+      "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -318,40 +929,125 @@
       "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 7
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.1,
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
       "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 3,
     "modelo": "Red neuronal MLP",
     "parametros": {
-      "model__regressor__activation": "relu",
+      "model__regressor__activation": "tanh",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8753833667822426
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8743940275021821
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 4,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 4,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -360,6 +1056,23 @@
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -368,6 +1081,23 @@
     "parametros": {
       "model__alpha": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -375,8 +1105,25 @@
     "modelo": "Elastic Net",
     "parametros": {
       "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -384,8 +1131,25 @@
     "modelo": "KNN",
     "parametros": {
       "model__n_neighbors": 9,
-      "model__weights": "distance"
+      "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -393,8 +1157,25 @@
     "modelo": "Árbol",
     "parametros": {
       "model__max_depth": 3,
-      "model__min_samples_leaf": 2
+      "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -402,17 +1183,51 @@
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
-      "model__min_samples_leaf": 1
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 4,
     "modelo": "Extra Trees",
     "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -421,8 +1236,25 @@
     "parametros": {
       "model__learning_rate": 0.05,
       "model__max_depth": 2,
-      "model__n_estimators": 160
+      "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -432,20 +1264,389 @@
       "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 15
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 4,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.1,
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
       "model__gamma": "scale"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 4,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8673875172425742
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8718715742383093
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.001
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 5,
+      "model__weights": "uniform"
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 80
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
     "modelo": "Red neuronal MLP",
     "parametros": {
       "model__regressor__activation": "relu",
@@ -455,203 +1656,276 @@
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8689438309374992
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.868442572144002
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Ridge",
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Lasso",
     "parametros": {
       "model__alpha": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Elastic Net",
     "parametros": {
       "model__alpha": 0.1,
       "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 15,
+      "model__n_neighbors": 9,
       "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Árbol",
     "parametros": {
       "model__max_depth": 3,
       "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Extra Trees",
     "parametros": {
-      "model__max_features": 0.8,
+      "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 6,
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 15,
-      "model__weights": "uniform"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 3,
-      "model__min_samples_leaf": 2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -661,6 +1935,23 @@
       "model__l2_regularization": 0.0,
       "model__max_leaf_nodes": 15
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -668,33 +1959,101 @@
     "modelo": "SVR",
     "parametros": {
       "model__C": 10.0,
-      "model__epsilon": 0.1,
+      "model__epsilon": 0.5,
       "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 6,
     "modelo": "Red neuronal MLP",
     "parametros": {
-      "model__regressor__activation": "tanh",
+      "model__regressor__activation": "relu",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8788279351592964
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8794022467714621
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -703,14 +2062,48 @@
     "parametros": {
       "model__alpha": 1.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.01
+      "model__alpha": 0.001
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -720,33 +2113,101 @@
       "model__alpha": 0.01,
       "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 15,
-      "model__weights": "distance"
+      "model__n_neighbors": 9,
+      "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": 3,
+      "model__max_depth": 5,
       "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "Random Forest",
     "parametros": {
-      "model__max_depth": null,
+      "model__max_depth": 6,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -756,6 +2217,23 @@
       "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -763,28 +2241,79 @@
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
-      "model__max_depth": 3,
+      "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 15
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 7,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
+      "model__C": 10.0,
       "model__epsilon": 0.5,
       "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -797,70 +2326,223 @@
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8803291778831358
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8769623502434738
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Ridge",
     "parametros": {
-      "model__alpha": 10.0
+      "model__alpha": 1.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.1
+      "model__alpha": 0.001
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Elastic Net",
     "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 9,
+      "model__n_neighbors": 15,
       "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 2
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Random Forest",
     "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 3
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -870,6 +2552,23 @@
       "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -880,6 +2579,23 @@
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -887,8 +2603,25 @@
     "modelo": "Hist Gradient Boosting",
     "parametros": {
       "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 15
+      "model__max_leaf_nodes": 7
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -899,30 +2632,98 @@
       "model__epsilon": 0.5,
       "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 8,
     "modelo": "Red neuronal MLP",
     "parametros": {
-      "model__regressor__activation": "relu",
+      "model__regressor__activation": "tanh",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8826637552202282
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8770005530053432
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 9,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 9,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -931,6 +2732,23 @@
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -939,6 +2757,23 @@
     "parametros": {
       "model__alpha": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -946,8 +2781,25 @@
     "modelo": "Elastic Net",
     "parametros": {
       "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -955,8 +2807,25 @@
     "modelo": "KNN",
     "parametros": {
       "model__n_neighbors": 9,
-      "model__weights": "distance"
+      "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -966,6 +2835,23 @@
       "model__max_depth": 3,
       "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -975,6 +2861,23 @@
       "model__max_depth": 6,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -984,60 +2887,178 @@
       "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 9,
     "modelo": "Gradient Boosting",
     "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 160
+      "model__learning_rate": 0.1,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 9,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 7
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 9,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.1,
-      "model__gamma": "scale"
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 9,
     "modelo": "Red neuronal MLP",
     "parametros": {
-      "model__regressor__activation": "relu",
+      "model__regressor__activation": "tanh",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
-        32,
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8749649350616235
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8737159595923129
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 10,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 10,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -1046,437 +3067,1937 @@
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 10,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.1
+      "model__alpha": 0.001
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 10,
     "modelo": "Elastic Net",
     "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 10,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "uniform"
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 5
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 7
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8804673556888059
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8854172250595544
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.01
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8724512996372366
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.874291602131788
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 7
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8727250242519239
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8717009317985139
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 1.0
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.001
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "uniform"
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 7
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8790223630946689
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.87946727865589
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.001
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
     "modelo": "KNN",
     "parametros": {
       "model__n_neighbors": 5,
       "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 10,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "tanh",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
+    "fold": 14,
     "modelo": "Árbol",
     "parametros": {
       "model__max_depth": 3,
       "model__min_samples_leaf": 2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 11,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.1,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 15,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 3,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
+    "fold": 14,
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
       "model__min_samples_leaf": 1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 12,
+    "fold": 14,
     "modelo": "Extra Trees",
     "parametros": {
-      "model__max_features": 0.8,
+      "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 12,
+    "fold": 14,
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 12,
+    "fold": 14,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 0.0,
+      "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 7
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 12,
+    "fold": 14,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.1,
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
       "model__gamma": "scale"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 12,
+    "fold": 14,
     "modelo": "Red neuronal MLP",
     "parametros": {
-      "model__regressor__activation": "relu",
+      "model__regressor__activation": "tanh",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
-        32,
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8798882071625597
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8865773418964176
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Ridge",
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.1
+      "model__alpha": 0.001
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Elastic Net",
     "parametros": {
-      "model__alpha": 0.1,
+      "model__alpha": 0.01,
       "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "KNN",
     "parametros": {
       "model__n_neighbors": 9,
       "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": null,
+      "model__max_depth": 3,
       "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
-      "model__min_samples_leaf": 1
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Extra Trees",
     "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 1
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 160
+      "model__max_depth": 2,
+      "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 0.0,
+      "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 15
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.1,
-      "model__gamma": "scale"
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 13,
+    "fold": 15,
     "modelo": "Red neuronal MLP",
     "parametros": {
       "model__regressor__activation": "tanh",
@@ -1486,671 +5007,1307 @@
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.869240177679289
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.870251532876726
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 14,
+    "fold": 16,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 14,
+    "fold": 16,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 14,
+    "fold": 16,
     "modelo": "Ridge",
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 14,
+    "fold": 16,
     "modelo": "Lasso",
     "parametros": {
       "model__alpha": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 14,
+    "fold": 16,
     "modelo": "Elastic Net",
     "parametros": {
       "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 14,
+    "fold": 16,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "distance"
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8684750724998668
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8702424760392552
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.01
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "uniform"
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 5
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 7
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": 0.1
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8760141649725887
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8785308400260629
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.001
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
     "modelo": "KNN",
     "parametros": {
       "model__n_neighbors": 5,
       "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 14,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "tanh",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 15,
-      "model__weights": "uniform"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 3,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
+    "fold": 18,
     "modelo": "Árbol",
     "parametros": {
       "model__max_depth": 3,
       "model__min_samples_leaf": 2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 16,
+    "fold": 18,
     "modelo": "Random Forest",
     "parametros": {
-      "model__max_depth": null,
+      "model__max_depth": 6,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 16,
+    "fold": 18,
     "modelo": "Extra Trees",
     "parametros": {
-      "model__max_features": 0.8,
+      "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 16,
+    "fold": 18,
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 16,
+    "fold": 18,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
       "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 15
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 16,
+    "fold": 18,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.1,
-      "model__gamma": "scale"
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 16,
+    "fold": 18,
     "modelo": "Red neuronal MLP",
     "parametros": {
       "model__regressor__activation": "relu",
       "model__regressor__alpha": 1.0,
       "model__regressor__hidden_layer_sizes": [
-        32,
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.876837367134951
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8783229783866604
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Ridge",
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.1
+      "model__alpha": 0.001
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Elastic Net",
     "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "KNN",
     "parametros": {
       "model__n_neighbors": 15,
       "model__weights": "distance"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Árbol",
     "parametros": {
       "model__max_depth": 3,
-      "model__min_samples_leaf": 5
+      "model__min_samples_leaf": 2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
       "model__min_samples_leaf": 1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Extra Trees",
     "parametros": {
       "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
-    "fold": 17,
+    "fold": 19,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
       "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 15
     },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 15,
-      "model__weights": "uniform"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 15,
-      "model__weights": "uniform"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 3,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.1,
-      "model__max_depth": 2,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 19,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 7
-    },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -2161,6 +6318,23 @@
       "model__epsilon": 0.5,
       "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -2173,18 +6347,69 @@
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.8669129163565324
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8703591929591816
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Referencia media",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Regresión lineal",
     "parametros": {},
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -2193,50 +6418,152 @@
     "parametros": {
       "model__alpha": 10.0
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.1
+      "model__alpha": 0.01
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Elastic Net",
     "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 15,
+      "model__n_neighbors": 9,
       "model__weights": "uniform"
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": 3,
+      "model__max_depth": 5,
       "model__min_samples_leaf": 5
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Random Forest",
     "parametros": {
-      "model__max_depth": null,
+      "model__max_depth": 6,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -2246,25 +6573,76 @@
       "model__max_features": 1.0,
       "model__min_samples_leaf": 3
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Gradient Boosting",
     "parametros": {
-      "model__learning_rate": 0.1,
-      "model__max_depth": 3,
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
       "model__n_estimators": 80
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
     "fold": 20,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 0.0,
+      "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 7
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -2272,9 +6650,26 @@
     "modelo": "SVR",
     "parametros": {
       "model__C": 10.0,
-      "model__epsilon": 0.1,
-      "model__gamma": "scale"
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   },
   {
@@ -2287,6 +6682,23 @@
         16
       ]
     },
+    "variables_seleccionadas": [
+      "weight",
+      "acceleration",
+      "origin"
+    ],
+    "variables_redundantes_excluidas": [
+      {
+        "variable": "horsepower",
+        "conservada": "weight",
+        "correlacion": 0.872355649298432
+      },
+      {
+        "variable": "cylinders",
+        "conservada": "weight",
+        "correlacion": 0.8759194517671318
+      }
+    ],
     "avisos_refit": []
   }
 ]

@@ -17,12 +17,12 @@ El ajuste final de la familia seleccionada usa GridSearchCV de 10 folds solo con
 Se divide por grupos de características idénticas después de excluir el año. El dataset ya había sido explorado: esta revisión no es una validación externa nueva nunca vista. Nuevos datos serían necesarios para esa confirmación.
 
 ## Resultado
-Modelo: SVR. MAE: 2.945 MPG; RMSE: 4.282 MPG; R²: 0.677. Ámbito: coches históricos 1970–1982, consumo urbano en galón estadounidense. MAE no es intervalo individual.
+Modelo: SVR. MAE: 3.055 MPG; RMSE: 4.341 MPG; R²: 0.695. Ámbito: coches históricos 1970–1982, consumo urbano en galón estadounidense. MAE no es intervalo individual.
 
 Fuente: Quinlan, R. (1993), Auto MPG, UCI, https://doi.org/10.24432/C5859H, CC BY 4.0. Copia de seaborn-data. Ver referencias en el notebook.
 
-## Interfaz y exclusión del año
+## Predictores finales
 
-La app usa dos vistas: Estimar consumo y Resultados del modelo. No solicita ni utiliza el año. El dataset original conserva su columna de año para mantener la copia original; el notebook la elimina antes de construir X y de calcular los grupos de partición. Todas las divisiones mantienen juntos los vectores de características idénticos.
+La app solo solicita peso, aceleración y origen. Año y cilindrada se excluyen por instrucción. El selector de redundancia del pipeline se reajusta dentro de cada fold; descarta potencia y cilindros en el ajuste final por correlación > 0,8 con el peso. La selección no usa validación ni prueba. El módulo feature_selection.py contiene el selector y se genera desde el notebook; debe acompañar al pipeline para cargarlo.
 
 Aplicación pública: https://mpg-consumo-samuek9.streamlit.app/

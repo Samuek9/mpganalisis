@@ -1,9 +1,8 @@
 variable,tipo,faltantes_train,unicos_train
-mpg,float64,0,107
+mpg,float64,0,100
 cylinders,int64,0,5
-displacement,float64,0,76
-horsepower,float64,2,81
-weight,int64,0,254
-acceleration,float64,0,92
+horsepower,float64,5,79
+weight,int64,0,256
+acceleration,float64,0,82
 origin,object,0,3
-name,object,0,224
+name,object,0,232

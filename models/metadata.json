@@ -1,8 +1,12 @@
 {
   "model_name": "SVR",
   "features": [
+    "weight",
+    "acceleration",
+    "origin"
+  ],
+  "candidate_features": [
     "cylinders",
-    "displacement",
     "horsepower",
     "weight",
     "acceleration",
@@ -13,17 +17,17 @@
   "train_rows": 278,
   "test_rows": 120,
   "metrics_test": {
-    "rmse": 4.2818426635063656,
-    "mae": 2.9453713625341824,
-    "r2": 0.6772362101132607
+    "rmse": 4.340869226155528,
+    "mae": 3.0554119886096713,
+    "r2": 0.6949165700250195
   },
   "metrics_train": {
-    "rmse": 2.9828324627218903,
-    "mae": 1.9338239780152562,
-    "r2": 0.8579336553917025
+    "rmse": 3.7801219908067263,
+    "mae": 2.6200447462611147,
+    "r2": 0.7635458181901744
   },
-  "cv_rmse": 3.6335030885440522,
-  "cv_rmse_std": 0.9899663148488586,
+  "cv_rmse": 4.134930357932003,
+  "cv_rmse_std": 0.7091192507256244,
   "python": "3.12.6",
   "versions": {
     "scikit-learn": "1.9.0",
@@ -34,33 +38,21 @@
     "streamlit": "1.66.1"
   },
   "dataset_sha256": "c14b8b855ea7ee86cb9736bf8caaf281c4685ca08826f3eb2acaccaaf40f0d5a",
-  "model_sha256": "cf384aafe53c27e58488b0b1aca3b47102587f947b471c428af2fef11614cb53",
-  "artifact_bytes": 9073,
-  "latency_ms_local": 4.457659999995182,
+  "model_sha256": "fdc771307f8815eebdae16e3fefab346867b66cf358fe957b85158e40be0e1cd",
+  "artifact_bytes": 6048,
+  "latency_ms_local": 4.448846666612856,
   "training_ranges": {
-    "cylinders": {
-      "min": 3.0,
-      "max": 8.0
-    },
-    "displacement": {
-      "min": 70.0,
-      "max": 455.0
-    },
-    "horsepower": {
-      "min": 46.0,
-      "max": 225.0
-    },
     "weight": {
       "min": 1613.0,
       "max": 5140.0
     },
     "acceleration": {
-      "min": 8.0,
+      "min": 9.5,
       "max": 24.8
     }
   },
   "selection": {
-    "modelo_menor_rmse": "SVR",
+    "modelo_menor_rmse": "Red neuronal MLP",
     "modelo_seleccionado": "SVR",
     "margen_practico_mpg": 0.15,
     "alpha": 0.05,
@@ -69,11 +61,11 @@
     "advertencia": "La ausencia de diferencias significativas no prueba equivalencia ni superioridad."
   },
   "final_params": {
-    "model__C": 100.0,
-    "model__epsilon": 0.1,
-    "model__gamma": 0.1
+    "model__C": 10.0,
+    "model__epsilon": 0.5,
+    "model__gamma": "scale"
   },
   "validation_design": "10 folds externos × 2 repeticiones; GridSearch interno de 3 folds. Ajuste final con CV de 10 folds.",
-  "holdout_provenance": "Partición por grupos de características idénticas, necesaria al excluir el año. Datos históricos ya analizados en versiones previas; no es validación externa nueva.",
+  "holdout_provenance": "Partición por grupos de características idénticas, necesaria al excluir el año y la cilindrada. Datos históricos ya analizados en versiones previas; no es validación externa nueva.",
   "scope": "Datos históricos de consumo urbano; año excluido. No validado con vehículos actuales."
 }
