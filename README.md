@@ -20,3 +20,9 @@ Se conserva el holdout ya reportado en la versión anterior. No se utiliza para 
 Modelo: SVR. MAE: 1.696 MPG; RMSE: 2.215 MPG; R²: 0.914. Ámbito: coches históricos 1970–1982, consumo urbano en galón estadounidense. MAE no es intervalo individual.
 
 Fuente: Quinlan, R. (1993), Auto MPG, UCI, https://doi.org/10.24432/C5859H, CC BY 4.0. Copia de seaborn-data. Ver referencias en el notebook.
+
+## Aplicación pública
+
+https://mpg-consumo-samuek9.streamlit.app/
+
+Publicada y probada: predicción individual, resultados y revisión de sobreajuste.

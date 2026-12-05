@@ -14,5 +14,14 @@
     "cobertura_validacion_externa_por_fila": 2,
     "advertencia": "Los controles verifican las rutas programadas; no certifican independencia estadística perfecta ni datos externos nuevos."
   },
-  "publicacion": "Preparado, no publicado en cuenta externa."
+  "publicacion": "Publicada y probada en Streamlit Community Cloud.",
+  "url_publica": "https://mpg-consumo-samuek9.streamlit.app/",
+  "notebook_celdas_codigo_ejecutadas": 25,
+  "errores_celdas": 0,
+  "pruebas_publicas": [
+    "carga del modelo",
+    "predicción individual 22.9 MPG para el caso por defecto",
+    "resultados",
+    "revisión de sobreajuste y curva"
+  ]
 }
