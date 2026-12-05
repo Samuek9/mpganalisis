@@ -1,0 +1,10 @@
+variable,tipo,faltantes_train,unicos_train
+mpg,float64,0,111
+cylinders,int64,0,5
+displacement,float64,0,72
+horsepower,float64,5,81
+weight,int64,0,257
+acceleration,float64,0,88
+model_year,int64,0,13
+origin,object,0,3
+name,object,0,217

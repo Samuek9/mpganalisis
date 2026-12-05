@@ -1,0 +1,12 @@
+{
+  "holdout_disjunto": true,
+  "outer_folds_sin_test": true,
+  "inner_folds_sin_outer_validation": true,
+  "imputacion_y_escalado_por_fold": true,
+  "objetivo_fuera_imputacion": true,
+  "parametros_elegidos_sin_validacion_externa": true,
+  "seleccion_por_pruebas_sin_holdout": true,
+  "persistencia_predicciones_identicas": true,
+  "cobertura_validacion_externa_por_fila": 2,
+  "advertencia": "Los controles verifican las rutas programadas; no certifican independencia estadística perfecta ni datos externos nuevos."
+}

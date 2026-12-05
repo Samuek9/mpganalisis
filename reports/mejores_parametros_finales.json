@@ -1,0 +1,5 @@
+{
+  "model__C": 10.0,
+  "model__epsilon": 0.5,
+  "model__gamma": "scale"
+}

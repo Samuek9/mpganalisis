@@ -1,0 +1,9 @@
+{
+  "modelo_menor_rmse": "SVR",
+  "modelo_seleccionado": "SVR",
+  "margen_practico_mpg": 0.15,
+  "alpha": 0.05,
+  "ganador_estadistico_unico": false,
+  "regla": "Dentro de 0.15 MPG del menor RMSE externo y sin desventaja detectada con t corregida + Holm; desempate por parsimonia predefinida.",
+  "advertencia": "La ausencia de diferencias significativas no prueba equivalencia ni superioridad."
+}

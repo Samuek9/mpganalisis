@@ -1,0 +1,315 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MPG · Análisis íntegro en notebook</title><style>body{max-width:1100px;margin:50px auto;padding:0 24px;font:16px/1.65 system-ui;color:#26332f}h1{letter-spacing:-.04em}table{border-collapse:collapse;display:block;overflow:auto;font-size:13px}td,th{padding:8px;border-bottom:1px solid #ddd}img{max-width:100%}.note{padding:18px;background:#fff3d6}pre{overflow:auto;background:#f0f4ef;padding:16px}</style>
+<h1>MPG · Análisis íntegro en notebook</h1>
+<p>Modelo seleccionado: <strong>SVR</strong>. MAE prueba: <strong>1.70 MPG</strong>; RMSE: <strong>2.22 MPG</strong>; R²: <strong>0.914</strong>.</p>
+<h2>Proceso sin uso de prueba para decidir</h2><p>70/30 fijo; 10 folds externos × 2 repeticiones; GridSearchCV interno de 3 folds. Pipelines ajustados en cada entrenamiento. Hipótesis sobre errores externos; ajuste final con CV de 10 folds.</p>
+<p class="note">No hay ganador estadístico único: True. La falta de significación no prueba equivalencia. Regla práctica: candidatos dentro de 0,15 MPG del menor RMSE, sin desventaja detectada tras t corregida y Holm; selección parsimoniosa. El holdout es el mismo de una versión anterior, no una validación externa nueva.</p>
+<h2>Modelos comparados</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>modelo</th>
+      <th>rmse_cv</th>
+      <th>rmse_cv_std</th>
+      <th>mae_cv</th>
+      <th>r2_cv</th>
+      <th>rmse_train_cv</th>
+      <th>brecha_train_cv</th>
+      <th>configuraciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SVR</td>
+      <td>2.8689</td>
+      <td>0.7729</td>
+      <td>2.0399</td>
+      <td>0.8544</td>
+      <td>2.2727</td>
+      <td>0.5962</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Extra Trees</td>
+      <td>2.8904</td>
+      <td>0.6826</td>
+      <td>2.0285</td>
+      <td>0.8524</td>
+      <td>0.1844</td>
+      <td>2.7059</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Red neuronal MLP</td>
+      <td>2.9188</td>
+      <td>0.7190</td>
+      <td>2.1010</td>
+      <td>0.8492</td>
+      <td>2.1587</td>
+      <td>0.7601</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Random Forest</td>
+      <td>2.9696</td>
+      <td>0.6202</td>
+      <td>2.0905</td>
+      <td>0.8465</td>
+      <td>1.3567</td>
+      <td>1.6129</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Gradient Boosting</td>
+      <td>3.0171</td>
+      <td>0.6565</td>
+      <td>2.1669</td>
+      <td>0.8412</td>
+      <td>1.7707</td>
+      <td>1.2464</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>KNN</td>
+      <td>3.0233</td>
+      <td>0.6859</td>
+      <td>2.1436</td>
+      <td>0.8416</td>
+      <td>0.1325</td>
+      <td>2.8907</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Hist Gradient Boosting</td>
+      <td>3.0576</td>
+      <td>0.5929</td>
+      <td>2.2124</td>
+      <td>0.8382</td>
+      <td>1.4897</td>
+      <td>1.5679</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Lasso</td>
+      <td>3.4602</td>
+      <td>0.5491</td>
+      <td>2.6379</td>
+      <td>0.7948</td>
+      <td>3.4197</td>
+      <td>0.0405</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Elastic Net</td>
+      <td>3.4806</td>
+      <td>0.5600</td>
+      <td>2.6520</td>
+      <td>0.7923</td>
+      <td>3.4230</td>
+      <td>0.0576</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>Árbol</td>
+      <td>3.4837</td>
+      <td>0.4575</td>
+      <td>2.4649</td>
+      <td>0.7905</td>
+      <td>2.1375</td>
+      <td>1.3462</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>Regresión lineal</td>
+      <td>3.5046</td>
+      <td>0.5375</td>
+      <td>2.7188</td>
+      <td>0.7892</td>
+      <td>3.3881</td>
+      <td>0.1165</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Ridge</td>
+      <td>3.5177</td>
+      <td>0.5407</td>
+      <td>2.7127</td>
+      <td>0.7874</td>
+      <td>3.3954</td>
+      <td>0.1223</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Referencia media</td>
+      <td>7.8616</td>
+      <td>1.0202</td>
+      <td>6.6588</td>
+      <td>-0.0294</td>
+      <td>7.9007</td>
+      <td>-0.0390</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+<img src="reports/comparacion_cv.png" alt="Comparación externa">
+<h2>Selección con pruebas de hipótesis</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>modelo</th>
+      <th>rmse_externo</th>
+      <th>diferencia_vs_menor_rmse</th>
+      <th>p_holm_vs_menor_rmse</th>
+      <th>desventaja_detectada</th>
+      <th>dentro_margen_practico</th>
+      <th>elegible</th>
+      <th>orden_parsimonia</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SVR</td>
+      <td>2.8689</td>
+      <td>0.0000</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>True</td>
+      <td>True</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Extra Trees</td>
+      <td>2.8904</td>
+      <td>0.0215</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>True</td>
+      <td>True</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Red neuronal MLP</td>
+      <td>2.9188</td>
+      <td>0.0499</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>True</td>
+      <td>True</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>Random Forest</td>
+      <td>2.9696</td>
+      <td>0.1007</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>True</td>
+      <td>True</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <td>Gradient Boosting</td>
+      <td>3.0171</td>
+      <td>0.1482</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>True</td>
+      <td>True</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>KNN</td>
+      <td>3.0233</td>
+      <td>0.1544</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Hist Gradient Boosting</td>
+      <td>3.0576</td>
+      <td>0.1887</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Lasso</td>
+      <td>3.4602</td>
+      <td>0.5913</td>
+      <td>1.0000</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Elastic Net</td>
+      <td>3.4806</td>
+      <td>0.6118</td>
+      <td>0.9169</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Árbol</td>
+      <td>3.4837</td>
+      <td>0.6149</td>
+      <td>0.5190</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>Regresión lineal</td>
+      <td>3.5046</td>
+      <td>0.6357</td>
+      <td>0.7198</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Ridge</td>
+      <td>3.5177</td>
+      <td>0.6489</td>
+      <td>0.6897</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+<p>ANOVA de referencia: p=2.7571e-05; Levene p=0.48964. Los folds no son independientes, por eso ANOVA y Tukey no gobiernan la decisión.</p>
+<p><a href="reports/comparaciones_corregidas_holm.csv">Todos los pares y ajuste de Holm</a> · <a href="reports/tukey_referencia_clase.txt">Tukey de referencia</a></p>
+<h2>Hiperparámetros finales</h2><pre>{
+  &quot;model__C&quot;: 10.0,
+  &quot;model__epsilon&quot;: 0.5,
+  &quot;model__gamma&quot;: &quot;scale&quot;
+}</pre>
+<h2>Revisión de sobreajuste</h2><p>Los errores de entrenamiento y validación externa se comparan por modelo; no se usa una regla universal del 5 %.</p><img src="reports/curva_aprendizaje.png" alt="Curva de aprendizaje"><h2>Prueba final</h2><img src="reports/evaluacion_final.png" alt="Prueba final">
+<p>El modelo guardado se ajustó solo con el 70 % y reproduce estas predicciones. No se eligió el ganador por el 30 %.</p>
+<h2>Controles</h2><pre>{
+  &quot;holdout_disjunto&quot;: true,
+  &quot;outer_folds_sin_test&quot;: true,
+  &quot;inner_folds_sin_outer_validation&quot;: true,
+  &quot;imputacion_y_escalado_por_fold&quot;: true,
+  &quot;objetivo_fuera_imputacion&quot;: true,
+  &quot;parametros_elegidos_sin_validacion_externa&quot;: true,
+  &quot;seleccion_por_pruebas_sin_holdout&quot;: true,
+  &quot;persistencia_predicciones_identicas&quot;: true,
+  &quot;cobertura_validacion_externa_por_fila&quot;: 2,
+  &quot;advertencia&quot;: &quot;Los controles verifican las rutas programadas; no certifican independencia estadística perfecta ni datos externos nuevos.&quot;
+}</pre>
+<p>Pipeline: 8582 bytes. Latencia local: 4.50 ms/fila (30 llamadas; no incluye red ni arranque).</p>
+<h2>Exploración</h2><p><a href="reports/ydata_entrenamiento.html">YData del entrenamiento</a>. Solo se perfiló el 70 %; no se tomaron decisiones con prueba.</p>
+<h2>Ámbito y fuentes</h2><p>Auto MPG, vehículos 1970–1982, consumo urbano. Quinlan (1993), UCI, CC BY 4.0. <a href="https://doi.org/10.24432/C5859H">DOI</a>.</p>
+<p><a href="https://scikit-learn.org/stable/auto_examples/model_selection/plot_grid_search_stats.html">Comparación estadística corregida</a> · <a href="https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html">Validación anidada</a></p>
+<p>El proceso completo y todos sus cálculos están en MPG_final.ipynb. La app se genera desde sus celdas; la publicación requiere la cuenta del usuario.</p></html>

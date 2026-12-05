@@ -1,0 +1,84 @@
+{
+  "model_name": "SVR",
+  "features": [
+    "cylinders",
+    "displacement",
+    "horsepower",
+    "weight",
+    "acceleration",
+    "model_year",
+    "origin"
+  ],
+  "target": "mpg",
+  "seed": 42,
+  "train_rows": 278,
+  "test_rows": 120,
+  "metrics_test": {
+    "rmse": 2.2153617248220248,
+    "mae": 1.6959253631829323,
+    "r2": 0.9144849113307694
+  },
+  "metrics_train": {
+    "rmse": 2.391618064992461,
+    "mae": 1.5808742299128726,
+    "r2": 0.9084107713711256
+  },
+  "cv_rmse": 2.8688576738632174,
+  "cv_rmse_std": 0.7729124974428504,
+  "python": "3.12.6",
+  "versions": {
+    "scikit-learn": "1.9.0",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "joblib": "1.5.3",
+    "streamlit": "1.66.1"
+  },
+  "dataset_sha256": "c14b8b855ea7ee86cb9736bf8caaf281c4685ca08826f3eb2acaccaaf40f0d5a",
+  "model_sha256": "23e1b17f7d191ac93e01fffedc36e1938a65112b14771dff8f04355a27f58147",
+  "artifact_bytes": 8582,
+  "latency_ms_local": 4.499153333320767,
+  "training_ranges": {
+    "cylinders": {
+      "min": 3.0,
+      "max": 8.0
+    },
+    "displacement": {
+      "min": 68.0,
+      "max": 455.0
+    },
+    "horsepower": {
+      "min": 46.0,
+      "max": 225.0
+    },
+    "weight": {
+      "min": 1613.0,
+      "max": 5140.0
+    },
+    "acceleration": {
+      "min": 8.0,
+      "max": 24.8
+    },
+    "model_year": {
+      "min": 70.0,
+      "max": 82.0
+    }
+  },
+  "selection": {
+    "modelo_menor_rmse": "SVR",
+    "modelo_seleccionado": "SVR",
+    "margen_practico_mpg": 0.15,
+    "alpha": 0.05,
+    "ganador_estadistico_unico": false,
+    "regla": "Dentro de 0.15 MPG del menor RMSE externo y sin desventaja detectada con t corregida + Holm; desempate por parsimonia predefinida.",
+    "advertencia": "La ausencia de diferencias significativas no prueba equivalencia ni superioridad."
+  },
+  "final_params": {
+    "model__C": 10.0,
+    "model__epsilon": 0.5,
+    "model__gamma": "scale"
+  },
+  "validation_design": "10 folds externos × 2 repeticiones; GridSearch interno de 3 folds. Ajuste final con CV de 10 folds.",
+  "holdout_provenance": "Mismo holdout de la versión anterior. No se utiliza para elegir; no es una nueva validación externa.",
+  "scope": "Vehículos 1970–1982; consumo urbano en galón estadounidense."
+}

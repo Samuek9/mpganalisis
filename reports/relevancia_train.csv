@@ -1,0 +1,7 @@
+variable,spearman_con_mpg,baja_asociacion_marginal
+cylinders,-0.8186975632852269,False
+displacement,-0.8507027831723702,False
+horsepower,-0.838762620772374,False
+weight,-0.8659282171927536,False
+acceleration,0.40080055104755324,False
+model_year,0.5932182229328352,False
