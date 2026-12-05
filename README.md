@@ -14,15 +14,15 @@ Subir el contenido generado a un repositorio propio. Seleccionar app.py y Python
 
 El ajuste final de la familia seleccionada usa GridSearchCV de 10 folds solo con train. El archivo desplegado coincide con la evaluación final; no se reajusta con prueba.
 
-Se conserva el holdout ya reportado en la versión anterior. No se utiliza para escoger, pero no puede considerarse una validación externa nueva nunca vista. Nuevos datos serían necesarios para esa confirmación.
+Se divide por grupos de características idénticas después de excluir el año. El dataset ya había sido explorado: esta revisión no es una validación externa nueva nunca vista. Nuevos datos serían necesarios para esa confirmación.
 
 ## Resultado
-Modelo: SVR. MAE: 1.696 MPG; RMSE: 2.215 MPG; R²: 0.914. Ámbito: coches históricos 1970–1982, consumo urbano en galón estadounidense. MAE no es intervalo individual.
+Modelo: SVR. MAE: 2.945 MPG; RMSE: 4.282 MPG; R²: 0.677. Ámbito: coches históricos 1970–1982, consumo urbano en galón estadounidense. MAE no es intervalo individual.
 
 Fuente: Quinlan, R. (1993), Auto MPG, UCI, https://doi.org/10.24432/C5859H, CC BY 4.0. Copia de seaborn-data. Ver referencias en el notebook.
 
-## Aplicación pública
+## Interfaz y exclusión del año
 
-https://mpg-consumo-samuek9.streamlit.app/
+La app usa dos vistas: Estimar consumo y Resultados del modelo. No solicita ni utiliza el año. El dataset original conserva su columna de año para mantener la copia original; el notebook la elimina antes de construir X y de calcular los grupos de partición. Todas las divisiones mantienen juntos los vectores de características idénticos.
 
-Publicada y probada: predicción individual, resultados y revisión de sobreajuste.
+Aplicación pública: https://mpg-consumo-samuek9.streamlit.app/

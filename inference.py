@@ -1,4 +1,5 @@
 
+
 """Contrato compartido por la app, las pruebas y el entrenamiento."""
 from pathlib import Path
 import json
@@ -7,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
-NUMERIC = ['cylinders', 'displacement', 'horsepower', 'weight', 'acceleration', 'model_year']
+NUMERIC = ['cylinders', 'displacement', 'horsepower', 'weight', 'acceleration']
 FEATURES = NUMERIC + ['origin']
 ORIGINS = ['europe', 'japan', 'usa']
 
@@ -38,9 +39,6 @@ def validate_inputs(frame):
             raise ValueError(f'{col} debe ser mayor que cero, o estar vacío.')
     if (~x['cylinders'].dropna().isin([3, 4, 5, 6, 8])).any():
         raise ValueError('cylinders debe ser 3, 4, 5, 6 u 8.')
-    year = x['model_year'].dropna()
-    if ((year < 70) | (year > 82) | (year % 1 != 0)).any():
-        raise ValueError('model_year debe estar entre 70 y 82 (1970–1982).')
     if x[NUMERIC].isna().all(axis=1).any():
         raise ValueError('Cada vehículo necesita al menos una característica numérica.')
     return x
@@ -71,4 +69,5 @@ def predict_frame(model, frame, metadata):
     if (pred <= 0).any():
         warnings.append('Hay predicciones no físicas; revise las características de entrada.')
     return out, warnings
+
 

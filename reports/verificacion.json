@@ -4,6 +4,8 @@
   "app_test": "carga, predicción y potencia desconocida: OK",
   "auditoria_fugas": {
     "holdout_disjunto": true,
+    "grupos_identicos_disjuntos_en_todas_las_particiones": true,
+    "model_year_excluido": true,
     "outer_folds_sin_test": true,
     "inner_folds_sin_outer_validation": true,
     "imputacion_y_escalado_por_fold": true,
@@ -14,14 +16,19 @@
     "cobertura_validacion_externa_por_fila": 2,
     "advertencia": "Los controles verifican las rutas programadas; no certifican independencia estadística perfecta ni datos externos nuevos."
   },
-  "publicacion": "Publicada y probada en Streamlit Community Cloud.",
-  "url_publica": "https://mpg-consumo-samuek9.streamlit.app/",
-  "notebook_celdas_codigo_ejecutadas": 25,
-  "errores_celdas": 0,
-  "pruebas_publicas": [
-    "carga del modelo",
-    "predicción individual 22.9 MPG para el caso por defecto",
-    "resultados",
-    "revisión de sobreajuste y curva"
-  ]
+  "publicacion": "Actualización en preparación.",
+  "modelo_sin_anio": true,
+  "predictores": [
+    "cylinders",
+    "displacement",
+    "horsepower",
+    "weight",
+    "acceleration",
+    "origin"
+  ],
+  "particiones_por_grupos": "Verificadas en holdout, folds externos e internos.",
+  "conversiones_unidades": "litros a pulgadas cúbicas y kg a libras: verificadas.",
+  "interfaz": "Dos vistas; sin selector de año ni carga CSV.",
+  "auditoria_independiente": "Métricas, estadísticas, selección, pipeline, índices y grupos: OK.",
+  "url_publica": "https://mpg-consumo-samuek9.streamlit.app/"
 }

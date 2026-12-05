@@ -1,149 +1,169 @@
-
-"""Streamlit: inferencia únicamente; no ejecuta entrenamiento ni perfilado."""
-from io import BytesIO
+"""Interfaz de predicción y resultados para usuarios de Auto MPG."""
 import json
 import numpy as np
 import pandas as pd
 import streamlit as st
 from threadpoolctl import threadpool_limits
-from inference import ROOT, FEATURES, load_bundle, predict_frame
+from inference import ROOT, load_bundle, predict_frame
 
-st.set_page_config(page_title='MPG · Consumo de vehículos',page_icon='🚘',layout='wide')
+LITRES_TO_CUBIC_INCHES = 61.0237440947
+KG_TO_LB = 2.20462262185
+ORIGIN_LABELS = {'usa': 'Estados Unidos', 'europe': 'Europa', 'japan': 'Japón'}
+MODEL_LABELS = {
+    'SVR': 'Regresión por vectores de soporte (SVR)',
+    'KNN': 'Vecinos más cercanos (KNN)',
+    'Árbol': 'Árbol de decisión',
+    'Red neuronal MLP': 'Red neuronal',
+    'Hist Gradient Boosting': 'Hist Gradient Boosting',
+}
+
+st.set_page_config(page_title='Consumo de combustible', page_icon='🚘', layout='wide')
 st.markdown("""<style>
- .block-container {max-width:1150px;padding-top:4.2rem;}
- h1 {letter-spacing:-.045em;} [data-testid="stMetricValue"] {font-variant-numeric:tabular-nums;}
- .eyebrow {font-size:.78rem;letter-spacing:.16em;color:#537267;font-weight:700;}
- </style>""",unsafe_allow_html=True)
+.block-container {max-width:1080px;padding-top:4rem;}
+h1 {letter-spacing:-.04em;}
+[data-testid="stMetricValue"] {font-variant-numeric:tabular-nums;}
+</style>""", unsafe_allow_html=True)
 
 
-@st.cache_resource(max_entries=1,show_spinner='Cargando modelo…')
+@st.cache_resource(max_entries=1, show_spinner='Preparando la estimación…')
 def cached_bundle(signature):
     return load_bundle()
 
 
-@st.cache_data(max_entries=1,show_spinner=False)
+@st.cache_data(max_entries=1, show_spinner=False)
 def saved_results(signature):
-    reports=ROOT/'reports'
-    return (pd.read_csv(reports/'comparacion_modelos.csv'),
-            pd.read_csv(reports/'resultados_folds.csv'),
-            json.loads((reports/'hipotesis.json').read_text(encoding='utf-8')))
-
-
-def show_prediction(frame,model,metadata):
-    with threadpool_limits(limits=1):
-        return predict_frame(model,frame,metadata)
+    return (pd.read_csv(ROOT/'reports/comparacion_modelos.csv'),
+            json.loads((ROOT/'reports/seleccion.json').read_text(encoding='utf-8')),
+            pd.read_csv(ROOT/'reports/comparaciones_corregidas_holm.csv'))
 
 
 try:
-    signature=(ROOT/'models/metadata.json').stat().st_mtime_ns
-    model,meta=cached_bundle(signature)
-except (OSError,ValueError,ImportError) as exc:
-    st.error('No se pudo cargar el modelo. Comprueba que la carpeta models esté incluida y que se hayan instalado las versiones indicadas en requirements.txt.')
+    signature = (ROOT/'models/metadata.json').stat().st_mtime_ns
+    model, meta = cached_bundle(signature)
+except (OSError, ValueError, ImportError):
+    st.error('La estimación no está disponible en este momento. Inténtalo más tarde.')
     st.stop()
 
-st.markdown('<div class="eyebrow">AUTO MPG · LABORATORIO PREDICTIVO</div>',unsafe_allow_html=True)
-st.title('Conoce el consumo estimado de un vehículo')
-st.write('Introduce sus características y estima cuántas millas recorrería por galón de gasolina.')
-st.info('Modelo para vehículos históricos de 1970 a 1982 y consumo en ciclo urbano. No está validado para vehículos actuales.')
-predict_tab,batch_tab,results_tab,method_tab=st.tabs(['Un vehículo','Varios vehículos','Resultados del análisis','Cómo se calculó'])
+st.title('Estima el consumo de combustible')
+st.write('Ingresa las características del vehículo para conocer su consumo aproximado en ciudad.')
+st.caption('Puedes ingresar las características del vehículo sin indicar su año. El modelo se entrenó con datos históricos; su rendimiento en vehículos actuales no ha sido validado.')
+prediction_tab, results_tab = st.tabs(['Estimar consumo', 'Resultados del modelo'])
 
-with predict_tab:
+with prediction_tab:
     st.subheader('Características del vehículo')
-    st.caption('MPG usa el galón estadounidense. Mantén las unidades que aparecen en cada campo.')
     with st.form('vehicle_form'):
-        a,b,c=st.columns(3)
-        with a:
-            year=st.selectbox('Año del modelo',list(range(1970,1983)),index=6)
-            cylinders=st.selectbox('Cilindros',[3,4,5,6,8],index=1)
-            origin=st.selectbox('Origen',['usa','europe','japan'],format_func=lambda x:{'usa':'Estados Unidos','europe':'Europa','japan':'Japón'}[x])
-        with b:
-            displacement=st.number_input('Cilindrada (pulgadas cúbicas)',min_value=1.,max_value=1000.,value=140.,step=1.)
-            weight=st.number_input('Peso (libras)',min_value=100.,max_value=15000.,value=2800.,step=25.)
-            acceleration=st.number_input('Tiempo de 0 a 60 mph (segundos)',min_value=1.,max_value=60.,value=16.,step=.1)
-        with c:
-            horsepower=st.number_input('Potencia (hp)',min_value=1.,max_value=1000.,value=90.,step=1.)
-            unknown_hp=st.checkbox('No conozco la potencia',key='unknown_hp')
-            st.caption('Si no conoces la potencia, el modelo utiliza la imputación aprendida durante el entrenamiento.')
-        submitted=st.form_submit_button('Estimar consumo',type='primary',width='stretch')
+        first, second = st.columns(2)
+        with first:
+            cylinders = st.selectbox('Número de cilindros', [3, 4, 5, 6, 8], index=1)
+            origin = st.selectbox('Origen', list(ORIGIN_LABELS), format_func=ORIGIN_LABELS.get)
+            displacement = st.number_input('Cilindrada del motor (litros)', min_value=.1, max_value=16., value=2.3, step=.1)
+        with second:
+            weight = st.number_input('Peso del vehículo (kg)', min_value=100., max_value=7000., value=1270., step=10.)
+            horsepower = st.number_input('Potencia del motor (hp)', min_value=1., max_value=1000., value=90., step=1.)
+            unknown_hp = st.checkbox('No conozco la potencia', key='unknown_hp')
+            acceleration = st.number_input('Tiempo de 0 a 60 mph (segundos)', min_value=1., max_value=60., value=16., step=.1,
+                help='60 mph equivalen a unos 96,6 km/h. Usa el tiempo hasta esa velocidad.')
+        submitted = st.form_submit_button('Calcular consumo', type='primary', width='stretch')
     if submitted:
-        frame=pd.DataFrame([{'cylinders':cylinders,'displacement':displacement,'horsepower':np.nan if unknown_hp else horsepower,
-                            'weight':weight,'acceleration':acceleration,'model_year':year-1900,'origin':origin}])
+        # El modelo recibió pulgadas cúbicas y libras; la interfaz solicita litros y kg.
+        frame = pd.DataFrame([{'cylinders': cylinders,
+            'displacement': displacement*LITRES_TO_CUBIC_INCHES,
+            'horsepower': np.nan if unknown_hp else horsepower,
+            'weight': weight*KG_TO_LB, 'acceleration': acceleration,
+            'origin': origin}])
         try:
-            out,notices=show_prediction(frame,model,meta)
-            st.session_state['last_prediction']={'out':out,'notices':notices}
-        except ValueError as exc:st.error(str(exc))
+            with threadpool_limits(limits=1):
+                output, notices = predict_frame(model, frame, meta)
+            details = {'Cilindros': str(cylinders), 'Origen': ORIGIN_LABELS[origin],
+                'Cilindrada': f'{displacement:g} litros', 'Peso': f'{weight:g} kg',
+                'Potencia': 'No ingresada' if unknown_hp else f'{horsepower:g} hp',
+                'Aceleración de 0 a 60 mph': f'{acceleration:g} segundos'}
+            st.session_state['last_prediction'] = {'output': output, 'notices': notices, 'details': details}
+        except ValueError:
+            st.error('No se pudo calcular el consumo. Revisa las características ingresadas.')
     if 'last_prediction' in st.session_state:
-        result=st.session_state['last_prediction'];out=result['out'];prediction=float(out.iloc[0].mpg_estimado)
-        st.divider();a,b=st.columns(2)
-        a.metric('Rendimiento estimado',f'{prediction:.1f} MPG')
-        l100=float(out.iloc[0].litros_100km_estimado)
-        b.metric('Consumo equivalente',f'{l100:.1f} L/100 km' if np.isfinite(l100) else 'No disponible')
-        st.caption(f'Como referencia, el error absoluto medio en prueba fue {meta["metrics_test"]["mae"]:.2f} MPG. No es un intervalo de confianza para este vehículo.')
-        for notice in result['notices']:st.warning(notice)
-        with st.expander('Ver características utilizadas'):st.dataframe(out,hide_index=True,width='stretch')
-
-with batch_tab:
-    st.subheader('Predicción desde un CSV')
-    st.write('Carga hasta 5.000 filas. Usa model_year entre 70 y 82 y origin como usa, europe o japan. Los campos numéricos vacíos se imputan automáticamente.')
-    example=pd.DataFrame([
-       dict(cylinders=4,displacement=140,horsepower=90,weight=2800,acceleration=16,model_year=76,origin='usa'),
-       dict(cylinders=4,displacement=98,horsepower=np.nan,weight=2200,acceleration=15,model_year=80,origin='japan')])[FEATURES]
-    st.download_button('Descargar plantilla CSV',example.to_csv(index=False).encode('utf-8'),file_name='vehiculos_ejemplo.csv',mime='text/csv')
-    upload=st.file_uploader('Seleccionar CSV',type=['csv'],max_upload_size=2)
-    if upload is not None:
-        try:
-            content=upload.getvalue()
-            if len(content)>2*1024*1024:raise ValueError('El archivo supera 2 MB.')
-            batch=pd.read_csv(BytesIO(content),nrows=5001)
-            out,notices=show_prediction(batch,model,meta)
-            st.success(f'{len(out):,} vehículos procesados.')
-            for notice in notices:st.warning(notice)
-            st.dataframe(out.head(100),hide_index=True,width='stretch')
-            st.caption('Vista previa de hasta 100 filas. La descarga incluye todas las predicciones.')
-            st.download_button('Descargar predicciones',out.to_csv(index=False).encode('utf-8-sig'),file_name='predicciones_mpg.csv',mime='text/csv')
-        except (ValueError,UnicodeDecodeError,pd.errors.ParserError,pd.errors.EmptyDataError) as exc:
-            st.error(f'No se pudo procesar el archivo: {exc}')
+        result = st.session_state['last_prediction']
+        row = result['output'].iloc[0]
+        st.divider()
+        st.subheader('Resultado de la última estimación')
+        first, second = st.columns(2)
+        litres = float(row.litros_100km_estimado)
+        first.metric('Consumo aproximado', f'{litres:.1f} L/100 km' if np.isfinite(litres) else 'No disponible',
+            help='Litros de combustible necesarios para recorrer 100 kilómetros. Un valor menor indica menor consumo.')
+        second.metric('Rendimiento equivalente', f'{row.mpg_estimado:.1f} MPG',
+            help='Millas recorridas por galón estadounidense. Un valor mayor indica mayor rendimiento.')
+        if np.isfinite(litres):
+            st.write(f'Con estas características, el vehículo consumiría aproximadamente **{litres:.1f} litros por cada 100 km** en ciudad.')
+        st.caption('Es una estimación, no una medición del consumo real. Si cambias los datos, pulsa «Calcular consumo» para actualizarla.')
+        for notice in result['notices']:
+            if 'vacíos' in notice:
+                st.info('Como no ingresaste la potencia, se utilizó un valor de referencia calculado con los vehículos de entrenamiento.')
+            elif 'fuera del rango' in notice:
+                names = {'cylinders': 'número de cilindros', 'displacement': 'cilindrada', 'horsepower': 'potencia',
+                         'weight': 'peso', 'acceleration': 'aceleración'}
+                label = names.get(notice.split(':')[0], 'dato ingresado')
+                st.warning(f'El valor de {label} está fuera del rango de los vehículos usados para entrenar el modelo. La estimación puede ser menos fiable.')
+            else:
+                st.warning('El resultado no es físicamente válido. Revisa los datos del vehículo.')
+        with st.expander('Datos usados para esta estimación'):
+            st.dataframe(pd.DataFrame(result['details'].items(), columns=['Característica', 'Valor']), hide_index=True, width='stretch')
 
 with results_tab:
-    st.subheader('Modelo seleccionado: '+meta['model_name'])
-    a,b,c=st.columns(3)
-    a.metric('MAE en prueba',f'{meta["metrics_test"]["mae"]:.2f} MPG')
-    b.metric('RMSE en prueba',f'{meta["metrics_test"]["rmse"]:.2f} MPG')
-    c.metric('R² en prueba',f'{meta["metrics_test"]["r2"]:.3f}')
-    st.caption(f'{meta["train_rows"]} vehículos para entrenamiento · {meta["test_rows"]} para prueba. Selección mediante validación anidada, pruebas corregidas y parsimonia, antes de evaluar la prueba.')
-    board,folds,hyp=saved_results(signature)
-    st.dataframe(board[['modelo','rmse_cv','rmse_cv_std','mae_cv','r2_cv','configuraciones']].rename(columns={
-        'modelo':'Modelo','rmse_cv':'RMSE CV','rmse_cv_std':'Desviación RMSE','mae_cv':'MAE CV','r2_cv':'R² CV','configuraciones':'Configuraciones'}),hide_index=True,width='stretch')
-    st.image(str(ROOT/'reports/comparacion_cv.png'),caption='RMSE en 20 validaciones externas anidadas; menor es mejor.')
-    st.image(str(ROOT/'reports/evaluacion_final.png'),caption='Evaluación del ganador en la prueba reservada.')
-    with st.expander('Revisión de sobreajuste'):
-        st.dataframe(board[['modelo','rmse_train_cv','rmse_cv','brecha_train_cv']],hide_index=True,width='stretch')
-        st.image(str(ROOT/'reports/curva_aprendizaje.png'),caption='Curva de aprendizaje del modelo seleccionado; tuning repetido dentro de cada tamaño.')
-        st.write('Una brecha entre entrenamiento y validación puede indicar sobreajuste. La dispersión entre particiones y la curva complementan el diagnóstico; no existe una regla universal del 5 %.')
-    with st.expander('Pruebas de hipótesis entre modelos'):
-        st.write('**H₀:** el RMSE medio es igual entre los modelos. **H₁:** al menos uno difiere.')
-        st.write(f'ANOVA: F = {hyp["anova_F"]:.3f}; p = {hyp["anova_p"]:.3g}.')
-        st.warning(hyp['alcance'])
-        st.write('La selección usa diferencias pareadas externas con varianza corregida y Holm, más una regla de parsimonia. ANOVA y Tukey se muestran como referencia de clase.')
-        st.write('Menor RMSE externo: '+hyp['selection']['modelo_menor_rmse'])
-        st.write('Ganador estadístico único: '+('Sí' if hyp['selection']['ganador_estadistico_unico'] else 'No; se aplicó la regla práctica de selección.'))
+    board, selection, statistical_pairs = saved_results(signature)
+    selected_name = meta['model_name']
+    selected = board.loc[board.modelo == selected_name].iloc[0]
+    candidates = board.loc[board.modelo != 'Referencia media'].copy()
+    st.subheader('Qué tan bien funciona la estimación')
+    st.caption('MPG significa millas por galón estadounidense. Un valor más alto indica mayor rendimiento del combustible.')
+    first, second, third = st.columns(3)
+    first.metric('Error medio', f'{meta["metrics_test"]["mae"]:.2f} MPG',
+        help='Promedio de las diferencias absolutas entre las estimaciones y el consumo real de los vehículos de prueba.')
+    second.metric('Vehículos de prueba', str(meta['test_rows']))
+    third.metric('Modelos comparados', str(len(candidates)))
+    st.write(f'En los **{meta["test_rows"]} vehículos reservados para la evaluación**, las estimaciones se apartaron del valor real '
+             f'**{meta["metrics_test"]["mae"]:.2f} MPG en promedio**. El error de un vehículo concreto puede ser mayor o menor.')
 
-with method_tab:
-    st.subheader('Del dato a la predicción')
-    st.markdown("""
-1. **Comprensión y calidad:** se revisaron tipos, faltantes, duplicados y variables disponibles.
-2. **Separación 70/30:** la prueba se reservó antes del ajuste del modelo.
-3. **Exploración del entrenamiento:** se estudiaron asociaciones y posibles redundancias; no se eliminaron automáticamente variables correlacionadas.
-4. **Preparación dentro de cada fold:** imputación de características, codificación del origen y estandarización numérica.
-5. **Comparación de modelos:** familias lineales, KNN, árboles, ensambles, SVR y red neuronal; validación anidada: 10 folds externos × 2 repeticiones y tuning interno de 3 folds.
-6. **Selección y prueba final:** pruebas pareadas corregidas y regla de parsimonia fijada antes de evaluar; después, evaluación sobre la prueba reservada.
-""")
-    st.caption('Se conserva el holdout de la versión anterior; no se utiliza para ajustar ni elegir modelos y no se presenta como una validación externa nueva.')
-    st.write('El nombre del vehículo se excluyó como identificador. La variable objetivo nunca interviene en la imputación. No se aplicó SMOTE: el problema es de regresión.')
-    st.write('La app utiliza el mismo pipeline ya evaluado. No vuelve a entrenar, no descarga datos y no necesita claves de servicios externos.')
-    st.caption('Dataset: Quinlan, R. (1993). Auto MPG. UCI Machine Learning Repository. DOI: 10.24432/C5859H. Copia distribuida por seaborn-data. Licencia CC BY 4.0.')
-    st.markdown('[Fuente UCI](https://archive.ics.uci.edu/dataset/9/auto+mpg) · [Datos utilizados](https://github.com/mwaskom/seaborn-data/blob/master/mpg.csv)')
+    st.subheader('El modelo que utiliza la herramienta')
+    st.write(f'**{MODEL_LABELS.get(selected_name, selected_name)}**. Estima el consumo a partir del origen y las características del vehículo.')
+    if selected_name == selection['modelo_menor_rmse']:
+        st.write('Se seleccionó porque obtuvo el **menor error promedio en la comparación de modelos**.')
+    else:
+        st.write('Se seleccionó por combinar un error cercano al menor observado con una menor complejidad, según la regla de selección del análisis.')
+    nearest = candidates.loc[candidates.modelo != selected_name, 'modelo'].head(2).tolist()
+    not_distinguished = []
+    for other in nearest:
+        pair = statistical_pairs[((statistical_pairs.modelo_a == selected_name) & (statistical_pairs.modelo_b == other)) |
+                                 ((statistical_pairs.modelo_b == selected_name) & (statistical_pairs.modelo_a == other))].iloc[0]
+        if pair.p_holm >= selection['alpha']:
+            not_distinguished.append(MODEL_LABELS.get(other, other))
+    if not_distinguished:
+        st.write('Los resultados fueron cercanos a los de **' + ' y '.join(not_distinguished) + '**. '
+                 'Las pruebas estadísticas no dieron evidencia suficiente para afirmar que el modelo seleccionado prediga mejor que ellos en la población estudiada.')
 
-st.divider()
-st.caption('Proyecto académico · Estimaciones, no mediciones de consumo real.')
+    st.subheader('Comparación de modelos')
+    st.caption('Se compararon con las mismas particiones de los datos de entrenamiento. El RMSE da más peso a los errores grandes: cuanto menor, mejor. No es la misma medida que el error medio mostrado arriba.')
+    comparison = candidates[['modelo', 'rmse_cv']].copy()
+    comparison['modelo'] = comparison['modelo'].map(lambda name: MODEL_LABELS.get(name, name) + (' · seleccionado' if name == selected_name else ''))
+    comparison.columns = ['Modelo', 'Error de validación: RMSE (MPG)']
+    st.dataframe(comparison, hide_index=True, width='stretch',
+        column_config={'Error de validación: RMSE (MPG)': st.column_config.NumberColumn(format='%.3f')})
+
+    st.subheader('Revisión del sobreajuste')
+    st.write('Un modelo puede aprender muy bien los ejemplos usados para entrenarlo y fallar con otros vehículos. '
+             'Para revisar este problema, se comparó su error al entrenar con su error en vehículos que no participaron en ese ajuste.')
+    first, second = st.columns(2)
+    first.metric('Error en entrenamiento (RMSE)', f'{selected.rmse_train_cv:.2f} MPG')
+    second.metric('Error en validación (RMSE)', f'{selected.rmse_cv:.2f} MPG')
+    st.write(f'En el modelo seleccionado, la diferencia fue de **{selected.brecha_train_cv:.2f} MPG**. '
+             'El error aumenta al evaluar otros vehículos. Esta comparación y la curva de aprendizaje permiten revisar el sobreajuste; no demuestran que esté completamente ausente.')
+    with st.expander('Ver cómo cambia el error al usar más datos'):
+        st.image(str(ROOT/'reports/curva_aprendizaje.png'),
+            caption='La curva de validación muestra el error con vehículos que no participaron en cada ajuste. Las barras indican la variación entre las tres pruebas de esta curva.')
+        st.write('En esta revisión, el error de validación disminuyó al incorporar más vehículos al entrenamiento.')
+    with st.expander('Otras medidas de la evaluación final'):
+        st.write(f'**RMSE: {meta["metrics_test"]["rmse"]:.2f} MPG.** Resume el tamaño de los errores y penaliza más los errores grandes.')
+        st.write(f'**R²: {meta["metrics_test"]["r2"]:.3f}.** Compara el modelo con predecir siempre el promedio. No es un porcentaje de predicciones correctas.')
+    st.caption('Estos resultados corresponden a vehículos históricos y consumo urbano. No permiten asegurar el mismo rendimiento en vehículos actuales.')
+    st.link_button('Ver el análisis completo en el notebook', 'https://github.com/Samuek9/mpganalisis/blob/main/MPG_final.ipynb')
+
 

@@ -1,9 +1,8 @@
 variable,coeficiente
-numeric__cylinders,0.019419538880259518
-numeric__displacement,1.2721870598924236
-numeric__horsepower,-0.2471438566079221
-numeric__weight,-5.613571469734707
-numeric__acceleration,0.3285447370546067
-numeric__model_year,2.889832252594818
-category__origin_japan,-0.07724121136316345
-category__origin_usa,-3.0576660821743054
+numeric__cylinders,-0.7592918663528485
+numeric__displacement,1.0415637013826506
+numeric__horsepower,-2.816874289919184
+numeric__weight,-3.8552720700415923
+numeric__acceleration,-0.29977010236100593
+category__origin_japan,2.3615543042011584
+category__origin_usa,-1.2147865394626018

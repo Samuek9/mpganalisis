@@ -15,7 +15,7 @@
     "fold": 1,
     "modelo": "Ridge",
     "parametros": {
-      "model__alpha": 1.0
+      "model__alpha": 10.0
     },
     "avisos_refit": []
   },
@@ -32,7 +32,7 @@
     "modelo": "Elastic Net",
     "parametros": {
       "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
+      "model__l1_ratio": 0.2
     },
     "avisos_refit": []
   },
@@ -40,251 +40,22 @@
     "fold": 1,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 1,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 1,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 1,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 1,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 1,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 1,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 1,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "tanh",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
+      "model__n_neighbors": 15,
       "model__weights": "uniform"
     },
     "avisos_refit": []
   },
   {
-    "fold": 2,
+    "fold": 1,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.1,
       "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 2,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
       "model__min_samples_leaf": 5
     },
     "avisos_refit": []
   },
   {
-    "fold": 3,
+    "fold": 1,
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
@@ -293,255 +64,26 @@
     "avisos_refit": []
   },
   {
-    "fold": 3,
+    "fold": 1,
     "modelo": "Extra Trees",
     "parametros": {
       "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 3,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "tanh",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 4,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "tanh",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
       "model__min_samples_leaf": 3
     },
     "avisos_refit": []
   },
   {
-    "fold": 5,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
+    "fold": 1,
     "modelo": "Gradient Boosting",
     "parametros": {
       "model__learning_rate": 0.05,
-      "model__max_depth": 3,
+      "model__max_depth": 2,
       "model__n_estimators": 80
     },
     "avisos_refit": []
   },
   {
-    "fold": 5,
+    "fold": 1,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
       "model__l2_regularization": 0.0,
@@ -550,349 +92,7 @@
     "avisos_refit": []
   },
   {
-    "fold": 5,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 5,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 6,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 7,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 8,
+    "fold": 1,
     "modelo": "SVR",
     "parametros": {
       "model__C": 100.0,
@@ -902,7 +102,7 @@
     "avisos_refit": []
   },
   {
-    "fold": 8,
+    "fold": 1,
     "modelo": "Red neuronal MLP",
     "parametros": {
       "model__regressor__activation": "relu",
@@ -915,19 +115,19 @@
     "avisos_refit": []
   },
   {
-    "fold": 9,
+    "fold": 2,
     "modelo": "Referencia media",
     "parametros": {},
     "avisos_refit": []
   },
   {
-    "fold": 9,
+    "fold": 2,
     "modelo": "Regresión lineal",
     "parametros": {},
     "avisos_refit": []
   },
   {
-    "fold": 9,
+    "fold": 2,
     "modelo": "Ridge",
     "parametros": {
       "model__alpha": 1.0
@@ -935,1044 +135,15 @@
     "avisos_refit": []
   },
   {
-    "fold": 9,
+    "fold": 2,
     "modelo": "Lasso",
     "parametros": {
-      "model__alpha": 0.1
+      "model__alpha": 0.01
     },
     "avisos_refit": []
   },
   {
-    "fold": 9,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.01,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.1,
-      "model__max_depth": 2,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 9,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.1,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 10,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 2,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 11,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "tanh",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 2
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": 6,
-      "model__min_samples_leaf": 3
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.1,
-      "model__max_depth": 2,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 12,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.1,
-      "model__max_depth": 2,
-      "model__n_estimators": 160
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 13,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 10.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.1,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 10.0,
-      "model__epsilon": 0.5,
-      "model__gamma": "scale"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 14,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 15,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.05,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 2.0,
-      "model__max_leaf_nodes": 7
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 16,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Elastic Net",
-    "parametros": {
-      "model__alpha": 0.1,
-      "model__l1_ratio": 0.8
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "KNN",
-    "parametros": {
-      "model__n_neighbors": 5,
-      "model__weights": "distance"
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Árbol",
-    "parametros": {
-      "model__max_depth": 5,
-      "model__min_samples_leaf": 5
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Random Forest",
-    "parametros": {
-      "model__max_depth": null,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Extra Trees",
-    "parametros": {
-      "model__max_features": 1.0,
-      "model__min_samples_leaf": 1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Gradient Boosting",
-    "parametros": {
-      "model__learning_rate": 0.1,
-      "model__max_depth": 3,
-      "model__n_estimators": 80
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Hist Gradient Boosting",
-    "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 15
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "SVR",
-    "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 17,
-    "modelo": "Red neuronal MLP",
-    "parametros": {
-      "model__regressor__activation": "relu",
-      "model__regressor__alpha": 1.0,
-      "model__regressor__hidden_layer_sizes": [
-        32,
-        16
-      ]
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Referencia media",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Regresión lineal",
-    "parametros": {},
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Ridge",
-    "parametros": {
-      "model__alpha": 1.0
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
-    "modelo": "Lasso",
-    "parametros": {
-      "model__alpha": 0.1
-    },
-    "avisos_refit": []
-  },
-  {
-    "fold": 18,
+    "fold": 2,
     "modelo": "Elastic Net",
     "parametros": {
       "model__alpha": 0.01,
@@ -1981,16 +152,16 @@
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 5,
+      "model__n_neighbors": 15,
       "model__weights": "distance"
     },
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "Árbol",
     "parametros": {
       "model__max_depth": 5,
@@ -1999,16 +170,16 @@
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "Random Forest",
     "parametros": {
-      "model__max_depth": null,
+      "model__max_depth": 6,
       "model__min_samples_leaf": 1
     },
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "Extra Trees",
     "parametros": {
       "model__max_features": 0.8,
@@ -2017,36 +188,36 @@
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "Gradient Boosting",
     "parametros": {
-      "model__learning_rate": 0.1,
+      "model__learning_rate": 0.05,
       "model__max_depth": 2,
       "model__n_estimators": 80
     },
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 15
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 7
     },
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 10.0,
+      "model__C": 100.0,
       "model__epsilon": 0.5,
-      "model__gamma": 0.1
+      "model__gamma": "scale"
     },
     "avisos_refit": []
   },
   {
-    "fold": 18,
+    "fold": 2,
     "modelo": "Red neuronal MLP",
     "parametros": {
       "model__regressor__activation": "relu",
@@ -2058,27 +229,27 @@
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
     "modelo": "Referencia media",
     "parametros": {},
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
     "modelo": "Regresión lineal",
     "parametros": {},
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
     "modelo": "Ridge",
     "parametros": {
-      "model__alpha": 1.0
+      "model__alpha": 10.0
     },
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
     "modelo": "Lasso",
     "parametros": {
       "model__alpha": 0.1
@@ -2086,7 +257,7 @@
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
     "modelo": "Elastic Net",
     "parametros": {
       "model__alpha": 0.1,
@@ -2095,7 +266,7 @@
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
     "modelo": "KNN",
     "parametros": {
       "model__n_neighbors": 9,
@@ -2104,16 +275,130 @@
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": null,
+      "model__max_depth": 3,
       "model__min_samples_leaf": 5
     },
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 3,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 3,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 3,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 3,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 3,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.1,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 3,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "distance"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 4,
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": 6,
@@ -2122,7 +407,7 @@
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 4,
     "modelo": "Extra Trees",
     "parametros": {
       "model__max_features": 0.8,
@@ -2131,36 +416,36 @@
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 4,
     "modelo": "Gradient Boosting",
     "parametros": {
-      "model__learning_rate": 0.1,
+      "model__learning_rate": 0.05,
       "model__max_depth": 2,
-      "model__n_estimators": 80
+      "model__n_estimators": 160
     },
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 4,
     "modelo": "Hist Gradient Boosting",
     "parametros": {
-      "model__l2_regularization": 0.0,
+      "model__l2_regularization": 2.0,
       "model__max_leaf_nodes": 15
     },
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 4,
     "modelo": "SVR",
     "parametros": {
       "model__C": 100.0,
-      "model__epsilon": 0.5,
+      "model__epsilon": 0.1,
       "model__gamma": "scale"
     },
     "avisos_refit": []
   },
   {
-    "fold": 19,
+    "fold": 4,
     "modelo": "Red neuronal MLP",
     "parametros": {
       "model__regressor__activation": "relu",
@@ -2173,6 +458,1724 @@
     "avisos_refit": []
   },
   {
+    "fold": 5,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 5,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 6,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 1.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.01
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.01,
+      "model__l1_ratio": 0.2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "distance"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 7,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 8,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "distance"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 160
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 9,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 5,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 10,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "distance"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 160
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 11,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "distance"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 12,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 160
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 13,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 5,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 14,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 15,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 1.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 9,
+      "model__weights": "distance"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 16,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "distance"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 2,
+      "model__n_estimators": 80
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 2.0,
+      "model__max_leaf_nodes": 15
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 17,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 1.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.8
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.05,
+      "model__max_depth": 3,
+      "model__n_estimators": 160
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 100.0,
+      "model__epsilon": 0.5,
+      "model__gamma": "scale"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 18,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Referencia media",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Regresión lineal",
+    "parametros": {},
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Ridge",
+    "parametros": {
+      "model__alpha": 10.0
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Lasso",
+    "parametros": {
+      "model__alpha": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Elastic Net",
+    "parametros": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0.2
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "KNN",
+    "parametros": {
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Árbol",
+    "parametros": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Random Forest",
+    "parametros": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Extra Trees",
+    "parametros": {
+      "model__max_features": 0.8,
+      "model__min_samples_leaf": 3
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Gradient Boosting",
+    "parametros": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 2,
+      "model__n_estimators": 160
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Hist Gradient Boosting",
+    "parametros": {
+      "model__l2_regularization": 0.0,
+      "model__max_leaf_nodes": 7
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "SVR",
+    "parametros": {
+      "model__C": 10.0,
+      "model__epsilon": 0.5,
+      "model__gamma": 0.1
+    },
+    "avisos_refit": []
+  },
+  {
+    "fold": 19,
+    "modelo": "Red neuronal MLP",
+    "parametros": {
+      "model__regressor__activation": "relu",
+      "model__regressor__alpha": 1.0,
+      "model__regressor__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "avisos_refit": []
+  },
+  {
     "fold": 20,
     "modelo": "Referencia media",
     "parametros": {},
@@ -2188,7 +2191,7 @@
     "fold": 20,
     "modelo": "Ridge",
     "parametros": {
-      "model__alpha": 1.0
+      "model__alpha": 10.0
     },
     "avisos_refit": []
   },
@@ -2213,8 +2216,8 @@
     "fold": 20,
     "modelo": "KNN",
     "parametros": {
-      "model__n_neighbors": 9,
-      "model__weights": "distance"
+      "model__n_neighbors": 15,
+      "model__weights": "uniform"
     },
     "avisos_refit": []
   },
@@ -2222,7 +2225,7 @@
     "fold": 20,
     "modelo": "Árbol",
     "parametros": {
-      "model__max_depth": null,
+      "model__max_depth": 3,
       "model__min_samples_leaf": 5
     },
     "avisos_refit": []
@@ -2232,7 +2235,7 @@
     "modelo": "Random Forest",
     "parametros": {
       "model__max_depth": null,
-      "model__min_samples_leaf": 1
+      "model__min_samples_leaf": 3
     },
     "avisos_refit": []
   },
@@ -2240,8 +2243,8 @@
     "fold": 20,
     "modelo": "Extra Trees",
     "parametros": {
-      "model__max_features": 0.8,
-      "model__min_samples_leaf": 1
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 3
     },
     "avisos_refit": []
   },
@@ -2260,7 +2263,7 @@
     "modelo": "Hist Gradient Boosting",
     "parametros": {
       "model__l2_regularization": 0.0,
-      "model__max_leaf_nodes": 15
+      "model__max_leaf_nodes": 7
     },
     "avisos_refit": []
   },
@@ -2268,9 +2271,9 @@
     "fold": 20,
     "modelo": "SVR",
     "parametros": {
-      "model__C": 100.0,
-      "model__epsilon": 0.5,
-      "model__gamma": 0.1
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale"
     },
     "avisos_refit": []
   },
